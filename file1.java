@@ -12,6 +12,6 @@ public class file1 {
         String firstName = obj.next();
         System.out.println("FirstName is: " + firstName
         );
-        obj.close(); // Scanner is closed.
+        obj.close(); // Scanner class is closed.
     }
 }
