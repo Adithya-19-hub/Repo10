@@ -13,5 +13,9 @@ public class file1 {
         System.out.println("FirstName is: " + firstName
         );
         obj.close(); // Scanner class is closed.
+
+
+        int a = 20;
+        System.out.printf("value is %d", a);
     }
 }
