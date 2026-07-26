@@ -13,5 +13,10 @@ public class file1 {
         System.out.println("FirstName is: " + firstName
         );
         obj.close(); // Scanner class is closed.
+
+        // Uncommited changes
+        System.out.println("Strings in java");
+        String str1 = "Hello";
+        System.out.println(str1); // Hello
     }
 }
